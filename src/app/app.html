@@ -1,0 +1,136 @@
+<header class="surface-0 shadow-1 flex align-items-center justify-content-between px-5 py-3 mb-4">    
+    <div class="font-bold text-xl cursor-pointer">
+        Portal de Noticias
+    </div>
+    <div class="flex gap-3">
+        <p-button icon="pi pi-search" [text]="true" [rounded]="true" severity="secondary"></p-button>
+        <p-button icon="pi pi-bell" [text]="true" [rounded]="true" severity="secondary"></p-button>
+        <p-button icon="pi pi-user" [text]="true" [rounded]="true" severity="secondary"></p-button>
+    </div>
+</header>
+
+<div class="grid px-4">
+    
+    <nav class="col-12 md:col-12 lg:col-3">
+        <div class="px-3">
+            <h3 class="mt-0 mb-3 text-xs text-600 font-bold tracking-wide">CATEGORÍAS</h3>
+            
+            <ul class="list-none p-0 m-0 flex flex-column gap-2">
+                <li class="flex align-items-center p-2 hover:surface-100 cursor-pointer border-round transition-colors">
+                    <i class="pi pi-chart-line text-red-500 mr-3 text-lg"></i>
+                    <span class="text-700 font-medium">Tendencias</span>
+                </li>
+                <li class="flex align-items-center p-2 hover:surface-100 cursor-pointer border-round transition-colors">
+                    <i class="pi pi-globe text-blue-500 mr-3 text-lg"></i>
+                    <span class="text-700 font-medium">Internacional</span>
+                </li>
+                <li class="flex align-items-center p-2 hover:surface-100 cursor-pointer border-round transition-colors">
+                    <i class="pi pi-chart-bar text-green-500 mr-3 text-lg"></i>
+                    <span class="text-700 font-medium">Economía</span>
+                </li>
+                <li class="flex align-items-center p-2 hover:surface-100 cursor-pointer border-round transition-colors">
+                    <i class="pi pi-desktop text-purple-500 mr-3 text-lg"></i>
+                    <span class="text-700 font-medium">Tecnología</span>
+                </li>
+            </ul>
+            <h3 class="mt-5 mb-3 text-xs text-600 font-bold tracking-wide">TEMAS DEL DÍA</h3>
+            <div class="flex flex-column gap-2 text-sm">
+                <a class="text-blue-500 cursor-pointer hover:underline">#EleccionesPresidenciales</a>
+                <a class="text-blue-500 cursor-pointer hover:underline">#CumbreClimatica2026</a>
+                <a class="text-blue-500 cursor-pointer hover:underline">#InnovaciónTecnológica</a>
+            </div>
+        </div>
+    </nav>
+    <main class="col-12 md:col-8 lg:col-6">
+        <div class="mb-5">
+            <img src="https://picsum.photos/seed/ciencia/800/400" alt="Noticia Principal" class="w-full border-round-xl mb-3 shadow-2" style="max-height: 400px; object-fit: cover;">
+            
+            <div class="flex align-items-center gap-3 mb-2">
+                <span class="bg-red-100 text-red-600 font-bold px-2 py-1 border-round text-xs">Ciencia</span>
+                <span class="text-500 text-sm"><i class="pi pi-eye mr-1"></i> 12.5k</span>
+            </div>
+            
+            <h1 class="mt-0 mb-2 text-3xl font-bold text-900">Descubrimiento científico revoluciona la medicina moderna</h1>
+            <p class="text-600 line-height-3 text-lg mt-0 mb-3">Un equipo internacional de investigadores ha logrado un avance significativo que podría cambiar el tratamiento de enfermedades crónicas en las próximas décadas.</p>
+            
+            <div class="flex align-items-center gap-2 text-500 text-sm">
+                <i class="pi pi-user"></i> <span>María González</span>
+                <i class="pi pi-clock ml-2"></i> <span>Hace 2 horas</span>
+            </div>
+        </div>
+        <h3 class="mb-3 text-xl text-900 font-bold">Noticias destacadas</h3>
+        
+        <div class="grid"> 
+            <div class="col-12 md:col-4">
+                <div class="border-1 surface-border border-round-xl p-2 h-full hover:shadow-2 transition-all cursor-pointer">
+                    <img src="https://picsum.photos/seed/ia/400/250" class="w-full border-round mb-2" style="height: 120px; object-fit: cover;">
+                    <span class="text-blue-500 font-bold text-xs bg-blue-50 px-2 py-1 border-round">Tecnología</span>
+                    <h4 class="mt-2 mb-2 text-sm text-900 line-height-2">Nueva tecnología de inteligencia artificial supera expectativas</h4>
+                </div>
+            </div>
+            <div class="col-12 md:col-4">
+                <div class="border-1 surface-border border-round-xl p-2 h-full hover:shadow-2 transition-all cursor-pointer">
+                    <img src="https://picsum.photos/seed/eco/400/250" class="w-full border-round mb-2" style="height: 120px; object-fit: cover;">
+                    <span class="text-green-500 font-bold text-xs bg-green-50 px-2 py-1 border-round">Economía</span>
+                    <h4 class="mt-2 mb-2 text-sm text-900 line-height-2">Economía global muestra señales de recuperación sostenida</h4>
+                </div>
+            </div>
+            <div class="col-12 md:col-4">
+                <div class="border-1 surface-border border-round-xl p-2 h-full hover:shadow-2 transition-all cursor-pointer">
+                    <img src="https://picsum.photos/seed/cine/400/250" class="w-full border-round mb-2" style="height: 120px; object-fit: cover;">
+                    <span class="text-purple-500 font-bold text-xs bg-purple-50 px-2 py-1 border-round">Cultura</span>
+                    <h4 class="mt-2 mb-2 text-sm text-900 line-height-2">Festival internacional de cine anuncia su programación</h4>
+                </div>
+            </div>
+        </div> 
+    </main>
+    <aside class="col-12 md:col-4 lg:col-3">
+        <div class="flex flex-column gap-4">
+            
+            <div class="bg-indigo-500 text-white border-round-xl p-4 shadow-2">
+                <span class="text-xs font-bold uppercase opacity-70">Patrocinado</span>
+                <h3 class="mt-2 mb-2 text-xl">Descubre el Futuro</h3>
+                <p class="text-sm line-height-3 mb-3 opacity-90">Las mejores ofertas en tecnología te esperan.</p>
+                <p-button label="Ver más" styleClass="p-button-sm p-button-outlined text-white border-white hover:bg-white hover:text-indigo-500 transition-colors"></p-button>
+            </div>
+            <div>
+                <h3 class="flex align-items-center gap-2 mt-0 mb-3 text-lg text-900">
+                    <i class="pi pi-fire text-orange-500"></i> En tendencia
+                </h3>
+                
+                <div class="flex flex-column gap-3">
+                    <div class="flex gap-3">
+                        <span class="text-2xl font-bold text-300">1</span>
+                        <div>
+                            <h4 class="m-0 text-sm text-800 line-height-2 hover:text-blue-500 cursor-pointer transition-colors">Elecciones presidenciales: Resultados preliminares</h4>
+                            <span class="text-xs text-500">45.2k lecturas</span>
+                        </div>
+                    </div>
+                    
+                    <div class="flex gap-3">
+                        <span class="text-2xl font-bold text-300">2</span>
+                        <div>
+                            <h4 class="m-0 text-sm text-800 line-height-2 hover:text-blue-500 cursor-pointer transition-colors">Nueva variante de virus preocupa a científicos</h4>
+                            <span class="text-xs text-500">38.1k lecturas</span>
+                        </div>
+                    </div>
+                    
+                    <div class="flex gap-3">
+                        <span class="text-2xl font-bold text-300">3</span>
+                        <div>
+                            <h4 class="m-0 text-sm text-800 line-height-2 hover:text-blue-500 cursor-pointer transition-colors">Criptomonedas alcanzan máximos históricos</h4>
+                            <span class="text-xs text-500">29.5k lecturas</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="surface-100 border-round-xl p-4 text-center">
+                <span class="text-xs font-bold uppercase text-500">Newsletter</span>
+                <h3 class="mt-2 mb-2 text-lg text-900">Suscríbete</h3>
+                <p class="text-sm text-600 mb-3 line-height-3">Recibe las noticias más importantes directo en tu correo.</p>
+                <input type="text" placeholder="tu@email.com" class="p-inputtext w-full mb-3 p-2 border-round">
+                <p-button label="Suscribirse" styleClass="w-full bg-gray-900 border-none hover:bg-gray-800"></p-button>
+            </div>
+        </div>
+    </aside>
+</div>
