@@ -1,0 +1,19 @@
+.ticker-track {
+  display: flex;
+  white-space: nowrap;
+  width: max-content;
+  animation: scroll-ticker 40s linear infinite;
+}
+
+.ticker-track:hover {
+  animation-play-state: paused;
+}
+
+@keyframes scroll-ticker {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
